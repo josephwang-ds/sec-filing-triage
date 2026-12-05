@@ -49,6 +49,11 @@
       "records": 2,
       "sha256": "d3edc8fbe534e0fa5d09fafc4ce615684d6cb944d58f8d42f0926ce71f01b922",
       "written_at": "2026-11-28T16:26:26.717606+00:00"
+    },
+    "2026-12-05.json": {
+      "records": 10,
+      "sha256": "1683ebc567307a73ad3309655139d63c6043408cb1a04a1af970186a53aa4b8b",
+      "written_at": "2026-12-05T16:37:18.878205+00:00"
     }
   },
   "schema_version": "1"

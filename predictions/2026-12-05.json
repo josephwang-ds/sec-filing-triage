@@ -1,0 +1,177 @@
+{
+  "schema_version": "1",
+  "date": "2026-12-05",
+  "written_at": "2026-12-05T16:37:18.878205+00:00",
+  "predicts_session": "2026-12-07",
+  "model": {
+    "estimator": "random_forest",
+    "switches": "trailing features shifted=yes, point-in-time entry=yes, point-in-time universe=yes, purged CV=yes, resolved-only issuer history=yes, open-anchored returns=NO, estimator=random_forest",
+    "reaction_threshold": 2.0,
+    "event_window_sessions": 2,
+    "trained_on_events": 12406,
+    "last_session_in_panel": "2026-12-04",
+    "inputs": {
+      "events": {
+        "rows": 12424,
+        "columns": [
+          "acceptance_time",
+          "accession",
+          "cik",
+          "event_id",
+          "filing_date",
+          "form",
+          "items",
+          "period_of_report",
+          "primary_document",
+          "text",
+          "ticker"
+        ],
+        "sha256": "b79ac276a7f9d6ca3351ab0a8051eba2c74b89224f63afc38e68898da3e79988"
+      },
+      "prices": {
+        "rows": 2020318,
+        "columns": [
+          "close",
+          "date",
+          "high",
+          "low",
+          "open",
+          "ticker",
+          "volume"
+        ],
+        "sha256": "a8399f0f1b9ebbddfbf74ad7c2bc171f62aac53354b0cbd026c09914bd9e0f34",
+        "first_session": "1962-01-02",
+        "last_session": "2026-12-04"
+      },
+      "membership": {
+        "rows": 194,
+        "columns": [
+          "cik",
+          "end_date",
+          "name",
+          "start_date",
+          "ticker"
+        ],
+        "sha256": "3d27695e518dab7784646cd7075b8438281f80363500c28375e0166267be6158"
+      },
+      "note": "Digests are over canonicalised content, not file bytes, so a pandas or pyarrow upgrade does not change them. Vendor prices are adjusted as of the pull date: a later split rewrites history without adding a row, which shows up here as an unchanged row count and a changed digest."
+    },
+    "environment": {
+      "python": "3.12.16",
+      "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+      "packages": {
+        "pandas": "3.1.2",
+        "numpy": "2.5.5",
+        "scipy": "1.18.1",
+        "scikit-learn": "1.9.1",
+        "pyarrow": "26.0.1",
+        "yfinance": "1.8.0",
+        "torch": null,
+        "transformers": null,
+        "chronos-forecasting": null
+      }
+    }
+  },
+  "predictions": [
+    {
+      "accession": "0000950157-26-001314",
+      "cik": 797468,
+      "ticker": "OXY",
+      "issuer": "OCCIDENTAL PETROLEUM CORP /DE/",
+      "acceptance_time": "2026-12-04T21:21:29-05:00",
+      "entry_session": "2026-12-07",
+      "rank": 1,
+      "score": 0.068762
+    },
+    {
+      "accession": "0000310158-26-000257",
+      "cik": 310158,
+      "ticker": "MRK",
+      "issuer": "Merck & Co., Inc.",
+      "acceptance_time": "2026-12-04T21:11:44-05:00",
+      "entry_session": "2026-12-07",
+      "rank": 2,
+      "score": 0.062497
+    },
+    {
+      "accession": "0001104659-26-134848",
+      "cik": 1018724,
+      "ticker": "AMZN",
+      "issuer": "AMAZON COM INC",
+      "acceptance_time": "2026-12-04T22:05:07-05:00",
+      "entry_session": "2026-12-07",
+      "rank": 3,
+      "score": 0.058283
+    },
+    {
+      "accession": "0001140361-26-047053",
+      "cik": 14272,
+      "ticker": "BMY",
+      "issuer": "BRISTOL MYERS SQUIBB CO",
+      "acceptance_time": "2026-12-04T22:07:47-05:00",
+      "entry_session": "2026-12-07",
+      "rank": 4,
+      "score": 0.05665
+    },
+    {
+      "accession": "0001104659-26-134827",
+      "cik": 1048911,
+      "ticker": "FDX",
+      "issuer": "FEDEX CORP",
+      "acceptance_time": "2026-12-04T21:32:47-05:00",
+      "entry_session": "2026-12-07",
+      "rank": 5,
+      "score": 0.054259
+    },
+    {
+      "accession": "0000202058-26-000093",
+      "cik": 202058,
+      "ticker": "LHX",
+      "issuer": "L3HARRIS TECHNOLOGIES, INC. /DE/",
+      "acceptance_time": "2026-12-04T21:46:21-05:00",
+      "entry_session": "2026-12-07",
+      "rank": 6,
+      "score": 0.05099
+    },
+    {
+      "accession": "0000753308-26-000092",
+      "cik": 753308,
+      "ticker": "NEE",
+      "issuer": "NEXTERA ENERGY INC",
+      "acceptance_time": "2026-12-04T18:14:33-05:00",
+      "entry_session": "2026-12-07",
+      "rank": 7,
+      "score": 0.049253
+    },
+    {
+      "accession": "0000783325-26-000117",
+      "cik": 783325,
+      "ticker": "WEC",
+      "issuer": "WEC ENERGY GROUP, INC.",
+      "acceptance_time": "2026-12-04T21:15:13-05:00",
+      "entry_session": "2026-12-07",
+      "rank": 8,
+      "score": 0.048965
+    },
+    {
+      "accession": "0001193125-26-487753",
+      "cik": 2969,
+      "ticker": "APD",
+      "issuer": "Air Products & Chemicals, Inc.",
+      "acceptance_time": "2026-12-04T13:15:13-05:00",
+      "entry_session": "2026-12-07",
+      "rank": 9,
+      "score": 0.041993
+    },
+    {
+      "accession": "0001053507-26-000175",
+      "cik": 1053507,
+      "ticker": "AMT",
+      "issuer": "AMERICAN TOWER CORP /MA/",
+      "acceptance_time": "2026-12-04T13:05:15-05:00",
+      "entry_session": "2026-12-07",
+      "rank": 10,
+      "score": 0.041758
+    }
+  ]
+}
