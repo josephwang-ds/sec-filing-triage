@@ -81,7 +81,16 @@
       "acceptance_time": "2026-12-04T21:21:29-05:00",
       "entry_session": "2026-12-07",
       "rank": 1,
-      "score": 0.068762
+      "score": 0.068762,
+      "outcome": {
+        "measured": true,
+        "measured_at": "2026-12-12T23:22:19.807693+00:00",
+        "label_end_session": "2026-12-08",
+        "car": -0.005141,
+        "reaction": 0.17847,
+        "material": false,
+        "reaction_threshold": 2.0
+      }
     },
     {
       "accession": "0000310158-26-000257",
@@ -91,7 +100,16 @@
       "acceptance_time": "2026-12-04T21:11:44-05:00",
       "entry_session": "2026-12-07",
       "rank": 2,
-      "score": 0.062497
+      "score": 0.062497,
+      "outcome": {
+        "measured": true,
+        "measured_at": "2026-12-12T23:22:19.807693+00:00",
+        "label_end_session": "2026-12-08",
+        "car": -0.009711,
+        "reaction": 0.315135,
+        "material": false,
+        "reaction_threshold": 2.0
+      }
     },
     {
       "accession": "0001104659-26-134848",
@@ -101,7 +119,16 @@
       "acceptance_time": "2026-12-04T22:05:07-05:00",
       "entry_session": "2026-12-07",
       "rank": 3,
-      "score": 0.058283
+      "score": 0.058283,
+      "outcome": {
+        "measured": true,
+        "measured_at": "2026-12-12T23:22:19.807693+00:00",
+        "label_end_session": "2026-12-08",
+        "car": 0.026022,
+        "reaction": 0.856739,
+        "material": false,
+        "reaction_threshold": 2.0
+      }
     },
     {
       "accession": "0001140361-26-047053",
@@ -111,7 +138,16 @@
       "acceptance_time": "2026-12-04T22:07:47-05:00",
       "entry_session": "2026-12-07",
       "rank": 4,
-      "score": 0.05665
+      "score": 0.05665,
+      "outcome": {
+        "measured": true,
+        "measured_at": "2026-12-12T23:22:19.807693+00:00",
+        "label_end_session": "2026-12-08",
+        "car": -0.04515,
+        "reaction": 1.71092,
+        "material": false,
+        "reaction_threshold": 2.0
+      }
     },
     {
       "accession": "0001104659-26-134827",
@@ -121,7 +157,16 @@
       "acceptance_time": "2026-12-04T21:32:47-05:00",
       "entry_session": "2026-12-07",
       "rank": 5,
-      "score": 0.054259
+      "score": 0.054259,
+      "outcome": {
+        "measured": true,
+        "measured_at": "2026-12-12T23:22:19.807693+00:00",
+        "label_end_session": "2026-12-08",
+        "car": -0.047135,
+        "reaction": 2.055128,
+        "material": true,
+        "reaction_threshold": 2.0
+      }
     },
     {
       "accession": "0000202058-26-000093",
@@ -131,7 +176,16 @@
       "acceptance_time": "2026-12-04T21:46:21-05:00",
       "entry_session": "2026-12-07",
       "rank": 6,
-      "score": 0.05099
+      "score": 0.05099,
+      "outcome": {
+        "measured": true,
+        "measured_at": "2026-12-12T23:22:19.807693+00:00",
+        "label_end_session": "2026-12-08",
+        "car": -0.029424,
+        "reaction": 1.069408,
+        "material": false,
+        "reaction_threshold": 2.0
+      }
     },
     {
       "accession": "0000753308-26-000092",
@@ -141,7 +195,16 @@
       "acceptance_time": "2026-12-04T18:14:33-05:00",
       "entry_session": "2026-12-07",
       "rank": 7,
-      "score": 0.049253
+      "score": 0.049253,
+      "outcome": {
+        "measured": true,
+        "measured_at": "2026-12-12T23:22:19.807693+00:00",
+        "label_end_session": "2026-12-08",
+        "car": -0.023842,
+        "reaction": 1.346815,
+        "material": false,
+        "reaction_threshold": 2.0
+      }
     },
     {
       "accession": "0000783325-26-000117",
@@ -151,7 +214,16 @@
       "acceptance_time": "2026-12-04T21:15:13-05:00",
       "entry_session": "2026-12-07",
       "rank": 8,
-      "score": 0.048965
+      "score": 0.048965,
+      "outcome": {
+        "measured": true,
+        "measured_at": "2026-12-12T23:22:19.807693+00:00",
+        "label_end_session": "2026-12-08",
+        "car": -0.008145,
+        "reaction": 0.480462,
+        "material": false,
+        "reaction_threshold": 2.0
+      }
     },
     {
       "accession": "0001193125-26-487753",
@@ -161,7 +233,16 @@
       "acceptance_time": "2026-12-04T13:15:13-05:00",
       "entry_session": "2026-12-07",
       "rank": 9,
-      "score": 0.041993
+      "score": 0.041993,
+      "outcome": {
+        "measured": true,
+        "measured_at": "2026-12-12T23:22:19.807693+00:00",
+        "label_end_session": "2026-12-08",
+        "car": -0.025169,
+        "reaction": 1.200912,
+        "material": false,
+        "reaction_threshold": 2.0
+      }
     },
     {
       "accession": "0001053507-26-000175",
@@ -171,7 +252,24 @@
       "acceptance_time": "2026-12-04T13:05:15-05:00",
       "entry_session": "2026-12-07",
       "rank": 10,
-      "score": 0.041758
+      "score": 0.041758,
+      "outcome": {
+        "measured": true,
+        "measured_at": "2026-12-12T23:22:19.807693+00:00",
+        "label_end_session": "2026-12-08",
+        "car": -0.00824,
+        "reaction": 0.296836,
+        "material": false,
+        "reaction_threshold": 2.0
+      }
     }
-  ]
+  ],
+  "scoring": {
+    "scored_at": "2026-12-12T23:22:19.807693+00:00",
+    "records": 10,
+    "scored": 10,
+    "unmeasurable": 0,
+    "pending": 0,
+    "price_panel_last_session": "2026-12-11"
+  }
 }

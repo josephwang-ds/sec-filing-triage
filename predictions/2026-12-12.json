@@ -1,0 +1,107 @@
+{
+  "schema_version": "1",
+  "date": "2026-12-12",
+  "written_at": "2026-12-12T23:22:40.608627+00:00",
+  "predicts_session": "2026-12-14",
+  "model": {
+    "estimator": "random_forest",
+    "switches": "trailing features shifted=yes, point-in-time entry=yes, point-in-time universe=yes, purged CV=yes, resolved-only issuer history=yes, open-anchored returns=NO, estimator=random_forest",
+    "reaction_threshold": 2.0,
+    "event_window_sessions": 2,
+    "trained_on_events": 12453,
+    "last_session_in_panel": "2026-12-11",
+    "inputs": {
+      "events": {
+        "rows": 12466,
+        "columns": [
+          "acceptance_time",
+          "accession",
+          "cik",
+          "event_id",
+          "filing_date",
+          "form",
+          "items",
+          "period_of_report",
+          "primary_document",
+          "text",
+          "ticker"
+        ],
+        "sha256": "c5e3a724029afaaa25d63963319eabdbf9b9589e5849d3a417550652cebf6c5b"
+      },
+      "prices": {
+        "rows": 2021298,
+        "columns": [
+          "close",
+          "date",
+          "high",
+          "low",
+          "open",
+          "ticker",
+          "volume"
+        ],
+        "sha256": "e0a7d4a46c3388da2eda725d2e4a8282fcb87bbb8d02ac957c5f001a6ed12b31",
+        "first_session": "1962-01-02",
+        "last_session": "2026-12-11"
+      },
+      "membership": {
+        "rows": 194,
+        "columns": [
+          "cik",
+          "end_date",
+          "name",
+          "start_date",
+          "ticker"
+        ],
+        "sha256": "3d27695e518dab7784646cd7075b8438281f80363500c28375e0166267be6158"
+      },
+      "note": "Digests are over canonicalised content, not file bytes, so a pandas or pyarrow upgrade does not change them. Vendor prices are adjusted as of the pull date: a later split rewrites history without adding a row, which shows up here as an unchanged row count and a changed digest."
+    },
+    "environment": {
+      "python": "3.12.16",
+      "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+      "packages": {
+        "pandas": "3.1.2",
+        "numpy": "2.5.5",
+        "scipy": "1.18.1",
+        "scikit-learn": "1.10.0",
+        "pyarrow": "26.0.1",
+        "yfinance": "1.8.0",
+        "torch": null,
+        "transformers": null,
+        "chronos-forecasting": null
+      }
+    }
+  },
+  "predictions": [
+    {
+      "accession": "0001413447-26-000066",
+      "cik": 1413447,
+      "ticker": "NXPI",
+      "issuer": "NXP Semiconductors N.V.",
+      "acceptance_time": "2026-12-11T11:03:56-05:00",
+      "entry_session": "2026-12-14",
+      "rank": 1,
+      "score": 0.10116
+    },
+    {
+      "accession": "0001140361-26-047735",
+      "cik": 1739940,
+      "ticker": "CI",
+      "issuer": "Cigna Group",
+      "acceptance_time": "2026-12-11T11:15:26-05:00",
+      "entry_session": "2026-12-14",
+      "rank": 2,
+      "score": 0.061784
+    },
+    {
+      "accession": "0001628280-26-078686",
+      "cik": 766704,
+      "ticker": "WELL",
+      "issuer": "WELLTOWER INC.",
+      "acceptance_time": "2026-12-11T22:23:13-05:00",
+      "entry_session": "2026-12-14",
+      "rank": 3,
+      "score": 0.061178
+    }
+  ]
+}
