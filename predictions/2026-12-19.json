@@ -1,0 +1,97 @@
+{
+  "schema_version": "1",
+  "date": "2026-12-19",
+  "written_at": "2026-12-19T13:34:11.955211+00:00",
+  "predicts_session": "2026-12-21",
+  "model": {
+    "estimator": "random_forest",
+    "switches": "trailing features shifted=yes, point-in-time entry=yes, point-in-time universe=yes, purged CV=yes, resolved-only issuer history=yes, open-anchored returns=NO, estimator=random_forest",
+    "reaction_threshold": 2.0,
+    "event_window_sessions": 2,
+    "trained_on_events": 12494,
+    "last_session_in_panel": "2026-12-18",
+    "inputs": {
+      "events": {
+        "rows": 12504,
+        "columns": [
+          "acceptance_time",
+          "accession",
+          "cik",
+          "event_id",
+          "filing_date",
+          "form",
+          "items",
+          "period_of_report",
+          "primary_document",
+          "text",
+          "ticker"
+        ],
+        "sha256": "469acea5310fe475a066b822829cb51de12e554b354cadd695c8d4f072a079bc"
+      },
+      "prices": {
+        "rows": 2022278,
+        "columns": [
+          "close",
+          "date",
+          "high",
+          "low",
+          "open",
+          "ticker",
+          "volume"
+        ],
+        "sha256": "ccd34d007833377a1b8e4fe9e399a1823d23c0c55135aa44863faa28154c8027",
+        "first_session": "1962-01-02",
+        "last_session": "2026-12-18"
+      },
+      "membership": {
+        "rows": 194,
+        "columns": [
+          "cik",
+          "end_date",
+          "name",
+          "start_date",
+          "ticker"
+        ],
+        "sha256": "3d27695e518dab7784646cd7075b8438281f80363500c28375e0166267be6158"
+      },
+      "note": "Digests are over canonicalised content, not file bytes, so a pandas or pyarrow upgrade does not change them. Vendor prices are adjusted as of the pull date: a later split rewrites history without adding a row, which shows up here as an unchanged row count and a changed digest."
+    },
+    "environment": {
+      "python": "3.12.16",
+      "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
+      "packages": {
+        "pandas": "3.1.2",
+        "numpy": "2.5.5",
+        "scipy": "1.18.1",
+        "scikit-learn": "1.10.0",
+        "pyarrow": "26.0.1",
+        "yfinance": "1.9.0",
+        "torch": null,
+        "transformers": null,
+        "chronos-forecasting": null
+      }
+    }
+  },
+  "predictions": [
+    {
+      "accession": "0000815097-26-000121",
+      "cik": 815097,
+      "ticker": "CCL",
+      "issuer": "Carnival Corp Ltd.",
+      "acceptance_time": "2026-12-18T14:16:14-05:00",
+      "entry_session": "2026-12-21",
+      "rank": 1,
+      "score": 0.141175
+    },
+    {
+      "accession": "0000080661-26-000396",
+      "cik": 80661,
+      "ticker": "PGR",
+      "issuer": "PROGRESSIVE CORP/OH/",
+      "acceptance_time": "2026-12-18T15:12:10-05:00",
+      "entry_session": "2026-12-21",
+      "rank": 2,
+      "score": 0.062805
+    }
+  ]
+}
